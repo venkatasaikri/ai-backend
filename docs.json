@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset password from Settings > Security."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refunds are allowed within 7 days of purchase."
+  },
+  {
+    "title": "Shipping",
+    "content": "Standard shipping takes 3-5 business days. Expedited takes 1-2 days."
+  }
+]
